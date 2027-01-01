@@ -141,5 +141,7 @@ export const snippets = $state({
 	clock: `<ds-clock></ds-clock>
 <div class="ds-grid" style="width: fit-content">
   <ds-clock style="--color: var(--color-ds-color)" hide-border></ds-clock>
-</div>`
+</div>`,
+	/* html */
+	setting: `<div class="setting ds-color"></div>`
 });

@@ -12,7 +12,7 @@
 
 	const date = new SvelteDate();
 
-	// counts to 15, then updates date and resets
+	// counts to 12, then updates date and resets
 	// this way, date isn't being assigned every second, but setInterval drift is still accounted for
 	let seconds = $state(date.getSeconds());
 

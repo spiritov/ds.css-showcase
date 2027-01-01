@@ -48,6 +48,7 @@
 				{@render NavItem('#bars', 'ds-slate', 'Bars')}
 				{@render NavItem('#buttons', 'ds-blue', 'Buttons')}
 				{@render NavItem('#radio-buttons', 'ds-blue', 'Radio Buttons')}
+				{@render NavItem('#setting', 'ds-blue', 'Setting')}
 				{@render NavItem('#grids', 'ds-slate', 'Grids')}
 				{@render NavItem('#info-box', 'ds-slate', 'Info Header')}
 				{@render NavItem('#input', 'ds-orange', 'Input')}
@@ -278,6 +279,22 @@
 				</fieldset>
 			</DSComponent>
 			<CodeSnippet code={snippets.radioButtons} />
+		</div>
+
+		<!-- setting -->
+		{@render PictoHeader('setting', 'Setting')}
+		<div class="flex flex-col ml-8 gap-1">
+			<div class="pictochat-message">
+				<header class="ds-teal-50">Tip</header>
+				<span
+					>If you include an image tag, use <strong>draggable="none"</strong> to prevent it from interfering
+					with the setting's pressed state.</span
+				>
+			</div>
+			<DSComponent>
+				<div class="setting {active}"></div>
+			</DSComponent>
+			<CodeSnippet code={snippets.setting} />
 		</div>
 
 		<!-- grids -->
